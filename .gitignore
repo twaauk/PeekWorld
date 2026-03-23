@@ -1,0 +1,49 @@
+# --- Unity 6 / Unity 6000系 対応版 .gitignore ---
+
+# [自動生成されるフォルダ] - これらはGitに入れません
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[MemoryCaptures]/
+[Uu]nityConfiguration.gen.cpp
+[Aa]ssetPostprocessor.gen.cpp
+
+# [Visual Studio / Rider 関連] - 各自の環境で生成されるため不要
+[Ss]ln
+.sln
+[Cc]sproj
+.csproj
+.unityproj
+[Uu]o
+.uo
+.vs/
+.idea/
+.vscode/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# [OS固有の一時ファイル]
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# [ビルド出力先] - もし自分でBuildフォルダを作っている場合
+/[Bb]uild/
+/[Bb]uilds/
+*.apk
+*.unitypackage
+
+# [MediaPipe / Native Plugins] 
+# 基本的に Assets/Plugins 以下の .so や .dll は含めますが、
+# もしビルド時のみ生成される一時的なものがあればここに追加します。
+
+# --- 必須で残すもの（これらが消えるとプロジェクトが壊れます） ---
+!/[Aa]ssets/
+!/[Pp]roject[Ss]ettings/
+!/[Pp]ackages/
+!/[Uu]ser[Ss]ettings/
