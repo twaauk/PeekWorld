@@ -119,3 +119,17 @@ express Statement of Purpose.
  d. Affirmer understands and acknowledges that Creative Commons is not a
     party to this document and has no duty or obligation with respect to
     this CC0 or use of the Work.
+---
+THIRD-PARTY SOFTWARE NOTICES AND INFORMATION
+
+This project includes third-party software and models. 
+These are NOT covered by the CC0 license above:
+
+1. MediaPipe Unity Plugin
+   - Developed by: homuler (https://github.com/homuler/MediaPipeUnityPlugin)
+   - License: MIT License (See Packages/com.github.homuler.mediapipe/LICENSE)
+
+2. MediaPipe Trained Models (.tflite)
+   - Developed by: Google
+   - License: Apache License 2.0 (See Assets/StreamingAssets/mediapipe)
+   - Source: https://github.com/google/mediapipe
